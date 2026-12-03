@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      prefHeight="420.0"
+      prefWidth="400.0"
+      spacing="8.0"
+      xmlns="http://javafx.com/javafx/18"
+      xmlns:fx="http://javafx.com/fxml/1">
+
+    <children>
+
+        <Label text="Create Your LoanDesk Account"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+        <Label prefWidth="250.0" text="First Name" />
+
+        <TextField fx:id="firstName"
+                   promptText="Enter your first name"
+                   maxWidth="250.0" />
+
+        <Label prefWidth="250.0" text="Last Name" />
+
+        <TextField fx:id="lastName"
+                   promptText="Enter your last name"
+                   maxWidth="250.0" />
+
+        <Label prefWidth="250.0" text="Username" />
+
+        <TextField fx:id="username"
+                   promptText="3–20 letters, numbers or underscores"
+                   maxWidth="250.0" />
+
+        <Label prefWidth="250.0" text="Password" />
+
+        <PasswordField fx:id="password"
+                       promptText="Create a password"
+                       maxWidth="250.0" />
+
+        <HBox alignment="CENTER"
+              prefHeight="40.0"
+              spacing="20.0">
+
+            <children>
+                <Button fx:id="createUser"
+                        mnemonicParsing="false"
+                        text="Create Account" />
+
+                <Button fx:id="close"
+                        mnemonicParsing="false"
+                        text="Close" />
+            </children>
+
+            <VBox.margin>
+                <Insets top="8.0" />
+            </VBox.margin>
+
+        </HBox>
+
+        <Label fx:id="status"
+               maxWidth="320.0"
+               wrapText="true" />
+
+    </children>
+
+    <padding>
+        <Insets top="15.0" right="20.0"
+                bottom="15.0" left="20.0" />
+    </padding>
+
+</VBox>

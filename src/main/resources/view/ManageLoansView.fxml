@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/18"
+            xmlns:fx="http://javafx.com/fxml/1"
+            prefWidth="1000.0"
+            prefHeight="600.0">
+
+    <top>
+        <VBox spacing="10.0">
+            <padding>
+                <Insets top="15.0" right="15.0"
+                        bottom="10.0" left="15.0"/>
+            </padding>
+
+            <Label text="Manage My Loans"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="loanTable"
+                   columnResizePolicy="CONSTRAINED_RESIZE_POLICY">
+
+            <columns>
+                <TableColumn fx:id="loanIdColumn"
+                             text="Loan ID" prefWidth="75.0"/>
+
+                <TableColumn fx:id="itemCodeColumn"
+                             text="Item Code" prefWidth="100.0"/>
+
+                <TableColumn fx:id="itemNameColumn"
+                             text="Item Name" prefWidth="130.0"/>
+
+                <TableColumn fx:id="borrowerNameColumn"
+                             text="Borrower" prefWidth="130.0"/>
+
+                <TableColumn fx:id="categoryColumn"
+                             text="Category" prefWidth="110.0"/>
+
+                <TableColumn fx:id="loanDateColumn"
+                             text="Loan Date" prefWidth="110.0"/>
+
+                <TableColumn fx:id="dueDateColumn"
+                             text="Due Date" prefWidth="110.0"/>
+
+                <TableColumn fx:id="returnDateColumn"
+                             text="Return Date" prefWidth="110.0"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10.0">
+            <padding>
+                <Insets top="12.0" right="12.0"
+                        bottom="12.0" left="12.0"/>
+            </padding>
+
+            <Button fx:id="addLoanButton"
+                    text="Add Loan"/>
+
+            <Button fx:id="editLoanButton"
+                    text="Edit Loan"/>
+
+            <Button fx:id="returnLoanButton"
+                    text="Mark Returned"/>
+
+            <Button fx:id="deleteLoanButton"
+                    text="Delete Loan"/>
+
+            <Button fx:id="refreshButton"
+                    text="Refresh"/>
+
+            <Button fx:id="exportButton"
+                    text="Export Loans"/>
+
+            <Button fx:id="closeButton"
+                    text="Close"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

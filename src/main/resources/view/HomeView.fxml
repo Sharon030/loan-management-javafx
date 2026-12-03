@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="450.0"
+      prefWidth="544.0"
+      spacing="20.0"
+      xmlns="http://javafx.com/javafx/18"
+      xmlns:fx="http://javafx.com/fxml/1">
+
+    <children>
+
+        <MenuBar prefHeight="25.0" VBox.vgrow="NEVER">
+            <menus>
+
+                <Menu mnemonicParsing="false" text="Profile">
+                    <items>
+                        <MenuItem fx:id="viewProfile"
+                                  mnemonicParsing="false"
+                                  text="View my profile" />
+
+                        <MenuItem fx:id="updateProfile"
+                                  mnemonicParsing="false"
+                                  text="Update my profile" />
+                    </items>
+                </Menu>
+
+                <Menu mnemonicParsing="false" text="Loans">
+                    <items>
+                        <MenuItem fx:id="manageLoans"
+                                  mnemonicParsing="false"
+                                  text="Manage my loans" />
+                    </items>
+                </Menu>
+
+                <Menu mnemonicParsing="false" text="Account">
+                    <items>
+                        <MenuItem fx:id="logout"
+                                  mnemonicParsing="false"
+                                  text="Logout" />
+                    </items>
+                </Menu>
+
+            </menus>
+        </MenuBar>
+
+        <VBox alignment="CENTER"
+              spacing="15.0"
+              VBox.vgrow="ALWAYS">
+
+            <padding>
+                <Insets top="20.0"
+                        right="25.0"
+                        bottom="20.0"
+                        left="25.0" />
+            </padding>
+
+            <children>
+
+                <Label text="LoanDesk"
+                       style="-fx-font-size: 30px; -fx-font-weight: bold;" />
+
+                <Label fx:id="welcomeLabel"
+                       text="Welcome to LoanDesk!"
+                       style="-fx-font-size: 20px;" />
+
+                <Label text="You can manage all your loans here!!."
+                       style="-fx-font-size: 14px;" />
+
+            </children>
+        </VBox>
+
+    </children>
+</VBox>
